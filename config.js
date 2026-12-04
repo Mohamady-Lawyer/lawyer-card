@@ -49,7 +49,7 @@ window.CONFIG = {
 
     // --- فيسبوك وإنستجرام ---
   // حط رابط الصفحة/الحساب. لو سيبته فاضي "" الزرار مش هيظهر
-  facebook: "",
+  facebook: "b64:aHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3Byb2ZpbGUucGhwP2lkPTYxNTkzMzg4MzczOTc0",
   instagram: "",
 
   // شكل زراير فيسبوك وإنستجرام:
